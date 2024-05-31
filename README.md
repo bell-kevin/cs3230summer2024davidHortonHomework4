@@ -2,6 +2,8 @@
 
 # CS 3230 Assignment #4
 
+https://cs3230-student-4-5c0302076aeb.herokuapp.com/answer/CanYouEat
+
 Goal: use abstract classes to clean up your REST API and get it up in the cloud.
 
 Instructions:
@@ -65,6 +67,8 @@ Instructions:
 
   ○ It’ll spit out a bunch of logs. When you see “https://thenameofyourapp.herokuapp.com/
   deployed to Heroku” then that means it completed successfully.
+
+  https://cs3230-student-4-5c0302076aeb.herokuapp.com/answer/CanYouEat
 
   ○ Test it by putting this URL in your browser:
 
