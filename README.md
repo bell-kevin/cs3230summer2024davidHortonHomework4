@@ -92,6 +92,8 @@ Instructions:
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2020-59-34.png)
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-13-25.png)
+
 ● Upload the submitToCanvas.asn file to Canvas
 
 Here’s the rubric for how the 30 total points are divvied up:
