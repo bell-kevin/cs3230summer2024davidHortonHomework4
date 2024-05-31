@@ -80,6 +80,10 @@ Instructions:
 
     ■ see the logs of your app: “heroku logs --tail”
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-17-24.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-17-36.png)
+
     ■ to restart it: “heroku restart”
 
 ● Double check that the project compiles and everything works
