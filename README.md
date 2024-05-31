@@ -1,8 +1,6 @@
 <a name="readme-top"></a>
 
-# 
-
-CS 3230 Assignment #4
+# CS 3230 Assignment #4
 
 Goal: use abstract classes to clean up your REST API and get it up in the cloud.
 
