@@ -59,6 +59,8 @@ Instructions:
 
   ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-09-50.png)
 
+  ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-13-25.png)
+
   ○ It’ll spit out a bunch of logs. When you see “https://thenameofyourapp.herokuapp.com/
   deployed to Heroku” then that means it completed successfully.
 
@@ -91,8 +93,6 @@ Instructions:
 ● Run the generateAssignmentFile gradle task
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2020-59-34.png)
-
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-13-25.png)
 
 ● Upload the submitToCanvas.asn file to Canvas
 
