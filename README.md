@@ -53,6 +53,8 @@ Instructions:
   ○ Login to Heroku and go to https://dashboard.heroku.com/apps and make sure you see
   an app there. Take note of the app name, click into it, and click on the Deploy tab.
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-27-48.png)
+
   ○ Follow the instructions on the screen to “Deploy using Heroku Git” (easiest in my
   opinion). Install the Heroku CLI, run “heroku login”, do “heroku git:remote -a
   nameofyourapp” in the root of the project, and then run “git push heroku main”.
