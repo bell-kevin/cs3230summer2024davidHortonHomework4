@@ -52,6 +52,8 @@ Instructions:
     you (in my account which I am paying for). Click the “Accept Invitation” link and create an
     account with Heroku.
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/heroku.PNG)
+
   ○ Login to Heroku and go to https://dashboard.heroku.com/apps and make sure you see
   an app there. Take note of the app name, click into it, and click on the Deploy tab.
 
