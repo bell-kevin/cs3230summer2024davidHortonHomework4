@@ -57,6 +57,8 @@ Instructions:
   opinion). Install the Heroku CLI, run “heroku login”, do “heroku git:remote -a
   nameofyourapp” in the root of the project, and then run “git push heroku main”.
 
+  ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework4/blob/main/Screenshot%20from%202024-05-30%2021-09-50.png)
+
   ○ It’ll spit out a bunch of logs. When you see “https://thenameofyourapp.herokuapp.com/
   deployed to Heroku” then that means it completed successfully.
 
